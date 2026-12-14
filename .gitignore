@@ -1,0 +1,5 @@
+X.npy
+*.pt
+*.mp3
+.DS_Store
+.ipynb_checkpoints/
